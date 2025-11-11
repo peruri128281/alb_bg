@@ -1,21 +1,4 @@
-/*variable "vpc_id" { type = string }
-variable "public_subnets" { type = list(string) }
-variable "alb_security_group_id" { type = string }
-variable "active_env" { type = string }
 
-variable "vpc_id" {
-  type        = string
-  description = "VPC ID where ALB SG will be created"
-}
-variable "blue_weight" {
-    type = number
-}
-
-variable "green_weight" {
-    type = number
-}*/
-
-# modules/alb/variables.tf
 
 variable "vpc_id" {
   type        = string
